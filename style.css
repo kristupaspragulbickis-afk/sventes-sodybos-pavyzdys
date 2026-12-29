@@ -1,0 +1,53 @@
+/* Only what every page needs to work. No look on purpose: the look belongs to this garage and is written below. */
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+a,button,input,select,textarea,label{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+input,select,textarea{font-size:max(16px,1em)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* "Sodžius": their aerial photo is the map. White, the red-brown of the house, the red of the bridge flowers. */
+:root{--wood:#3a1a17;--red:#b51f3a;--ink:#241715;--soft:#67524e;--pale:#f3eceb;--edge:clamp(18px,4.2vw,68px)}
+body{background:#fff;color:var(--ink);font:400 19px/1.45 "Alegreya Sans",Candara,sans-serif}
+h1,h2,h3{margin:0;font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance}h1{font-size:clamp(33px,3.2vw,50px);letter-spacing:-.012em}h2{font-size:clamp(29px,3vw,46px);letter-spacing:-.01em}h3{font-size:25px}
+p,ul,dl,dd{margin:0}a{color:inherit;text-underline-offset:5px}img{width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:3px solid #2f6fd0;outline-offset:3px;border-radius:3px}
+.demo{font-size:15px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 30px;border:0;border-radius:26px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;transition:background .15s,transform .1s}.go:hover{background:#8d142b}.go:active{transform:scale(.98)}
+
+header{display:flex;align-items:center;gap:20px;height:72px;padding:0 var(--edge);background:var(--wood);color:#fff}
+.name{margin-right:auto;font:800 31px/1 Alegreya,Georgia,serif;text-decoration:none;padding:8px 0}.tel{padding:10px 0;font-weight:700;text-decoration:none}
+.langs{display:flex}.langs button{min-width:44px;height:44px;padding:0;border:0;background:none;color:#fff;border-radius:22px}.langs [aria-pressed=true]{background:#fff;color:var(--wood);font-weight:700}
+
+.open{display:grid;grid-template:auto 1fr/minmax(0,1.28fr) minmax(0,1fr);height:calc(100vh - 72px);min-height:700px;max-height:900px}
+.map{grid-row:1/3;position:relative;overflow:hidden;cursor:pointer;background:#33524c}.map img,.map svg{position:absolute;inset:0;width:100%;height:100%}.map img{object-position:0 50%}
+.route{fill:none;stroke:#fff;stroke-width:6;stroke-dasharray:3 17;stroke-linecap:round;stroke-linejoin:round}
+.pin circle{fill:#fff;stroke:var(--wood);stroke-width:5;transition:fill .15s}.pin text{font:700 36px "Alegreya Sans",sans-serif;fill:var(--wood)}.on .pin circle{fill:var(--red);stroke:#fff}.on .pin text{fill:#fff}.on .pin{transform:scale(1.35)}.pin{transition:transform .2s ease-out}
+.say{padding:clamp(16px,2.6vh,30px) var(--edge) 14px clamp(24px,2.8vw,44px)}.say h1{margin:4px 0 8px}
+.stop{display:flex;flex-direction:column;min-height:0;padding:0 var(--edge) 20px clamp(24px,2.8vw,44px)}.stop h2{font-size:25px}
+.nums{display:grid;grid-template-columns:repeat(6,1fr);max-width:400px;margin:8px 0 12px}.nums button{justify-self:start;width:44px;height:44px;padding:0;border:2px solid var(--wood);border-radius:50%;background:#fff;font-weight:700;transition:background .15s}.nums button:hover{background:var(--pale)}.nums [aria-pressed=true],.nums [aria-pressed=true]:hover{background:var(--red);border-color:var(--red);color:#fff}
+.shot{position:relative;flex:1;min-height:180px;border-radius:6px;overflow:hidden;background:var(--pale)}.shot div{position:absolute;inset:0;opacity:0;transition:opacity .3s}.shot .on{opacity:1}
+.tale{padding-top:12px;min-height:92px}.tale p{margin-top:2px}
+
+.feast{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(24px,3vw,44px);padding:clamp(56px,7vw,108px) var(--edge)}
+.words{grid-column:1/6;align-self:center}.words p{margin-top:14px;font-size:21px}.words p+p{font-size:19px;color:var(--soft)}.food{grid-column:6/13;aspect-ratio:3/2;border-radius:6px;overflow:hidden}
+.table{grid-column:1/6;aspect-ratio:3/2;border-radius:6px;overflow:hidden}.fit{grid-column:6/13;align-self:center}.fit dl{margin-top:14px}.fit dl div{display:grid;grid-template-columns:5.2em 1fr;align-items:baseline;gap:18px;padding:4px 0}.fit dt{font:700 34px/1.2 Alegreya,Georgia,serif;color:var(--red);white-space:nowrap;font-variant-numeric:lining-nums}.fit dl div{font-size:21px}.fit dl div{grid-template-columns:140px 1fr}
+.eve{background:#140d12;color:#fff}.dusk{height:min(47vw,640px)}.dusk img{object-position:40% 60%}.night{display:grid;grid-template-columns:7fr 5fr;gap:12px clamp(32px,6vw,96px);align-items:end;padding:28px var(--edge) clamp(44px,5vw,72px)}.night p{font-size:21px}
+.know h2{margin-top:-9px}.know{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px clamp(32px,6vw,96px);padding:clamp(56px,7vw,108px) var(--edge)}.know dl{margin-top:24px;columns:2;column-gap:44px}.know dl div{break-inside:avoid;padding-bottom:22px}.know dt{font-weight:700;font-size:21px}.know dd{color:var(--soft)}.kids{position:relative;min-height:380px;border-radius:6px;overflow:hidden}.kids img{position:absolute;inset:0;object-position:58% 50%}
+.book{display:grid;grid-template-columns:5fr 7fr;gap:28px clamp(32px,6vw,96px);padding:clamp(48px,6vw,92px) var(--edge);background:var(--pale)}.lead p{margin-top:14px}.ring a{font:700 31px Alegreya,Georgia,serif;font-variant-numeric:lining-nums;text-decoration:none}.more{display:inline-block;padding:9px 0;font-weight:700}
+fieldset{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}legend{padding:0;margin-bottom:8px;font-weight:700}fieldset button{min-height:46px;padding:6px 18px;border:1.5px solid #8f7772;border-radius:23px;background:#fff}fieldset button:hover{border-color:var(--wood)}fieldset [aria-pressed=true]{background:var(--wood);border-color:var(--wood);color:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}form label{display:block;margin-top:16px;font-weight:700}form input,textarea{display:block;width:100%;min-height:52px;margin-top:6px;padding:10px 16px;border:1.5px solid #8f7772;border-radius:6px;background:#fff}textarea{resize:vertical}::placeholder{color:#6f5d59;opacity:1}
+[aria-invalid=true]{border-color:#a11d12;border-width:2px}.book .err{margin:0;color:#a11d12;font-size:16px}form .go{margin-top:22px}
+.done{outline:0}.done dl{margin:16px 0;padding:6px 22px;border-radius:6px;background:#fff}.done dl div{padding:10px 0}.done dt{font-size:16px;color:var(--soft)}.done dd{font-weight:700;overflow-wrap:anywhere}.redo{min-height:44px;padding:0;border:0;background:none;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+footer{display:grid;grid-template-columns:5fr 7fr;gap:8px clamp(32px,6vw,96px);padding:clamp(40px,5vw,72px) var(--edge);background:var(--wood);color:#fff}footer h2{grid-row:1/4}.links{display:flex;flex-wrap:wrap;gap:0 26px}.links a{padding:9px 0;font-weight:700}footer .demo{color:#dcc5c1}
+.dock{display:none}
+@media(max-width:959px){
+ header{height:60px;gap:12px}.tel{display:none}.open{display:block;height:auto;min-height:0;max-height:none}.say,.stop{padding:16px var(--edge)}.map{aspect-ratio:1.16;max-height:560px;width:100%}.pin text{font-size:38px}.pin{transform:scale(1.35)}.on .pin{transform:scale(1.75)}.route{stroke-width:8}
+ .shot{aspect-ratio:3/2;flex:none;order:1}.tale{min-height:92px;padding:0 0 10px}.say{padding-bottom:12px}
+ .feast,.night,.know,.book,footer{grid-template-columns:minmax(0,1fr)}.words,.food,.table,.fit{grid-column:1}.kids{min-height:0;aspect-ratio:3/2}.dusk{height:auto;aspect-ratio:3/2}.dusk img{object-position:32% 50%}footer h2{grid-row:auto}.know h2{margin-top:0}
+ .dock{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e0d3d0}.dock a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:24px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}.dock a:first-child{background:var(--wood)}}
+@media(max-width:600px){.know dl{columns:1}.pair{grid-template-columns:minmax(0,1fr)}.fit dl div{grid-template-columns:112px 1fr;gap:12px;font-size:19px}.fit dt{font-size:28px}}
